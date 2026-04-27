@@ -1,0 +1,20 @@
+{
+  "name": "phaser",
+  "version": "2.1.0",
+  "description": "General-purpose structured deliberation MCP server. Phased protocol (blind/read/validate/debate/resolve) with conflict detection, voting, and annotation types.",
+  "author": {
+    "name": "daystrom-institute"
+  },
+  "repository": "https://github.com/daystrom-institute/phaser",
+  "license": "MIT",
+  "keywords": [
+    "whiteboard",
+    "deliberation",
+    "coordination",
+    "mcp",
+    "phased-protocol",
+    "conflict-detection",
+    "phaser"
+  ],
+  "mcpServers": "./.mcp.json"
+}
